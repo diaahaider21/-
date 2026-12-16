@@ -1,0 +1,48 @@
+{
+  "id": "desert_conflict",
+  "nameEn": "Desert Conflict",
+  "nameAr": "صراع الصحراء",
+  "width": 140.0,
+  "depth": 140.0,
+  "gridResolution": 70,
+  "basePlateau": {
+    "centerX": -34.0,
+    "centerZ": 34.0,
+    "radius": 24.0,
+    "elevation": 0.4
+  },
+  "enemyOutpostPlateau": {
+    "centerX": 38.0,
+    "centerZ": -36.0,
+    "radius": 20.0,
+    "elevation": 0.5
+  },
+  "roads": [
+    {
+      "name": "Central Supply Highway",
+      "points": [
+        { "x": -56.0, "z": 52.0 },
+        { "x": -24.0, "z": 24.0 },
+        { "x": 0.0, "z": 0.0 },
+        { "x": 26.0, "z": -24.0 },
+        { "x": 54.0, "z": -50.0 }
+      ],
+      "width": 6.5
+    }
+  ],
+  "ridges": [
+    { "x": -10.0, "z": -18.0, "radiusX": 14.0, "radiusZ": 8.0, "height": 5.5 },
+    { "x": 14.0, "z": 16.0, "radiusX": 12.0, "radiusZ": 9.0, "height": 5.0 },
+    { "x": -46.0, "z": -22.0, "radiusX": 16.0, "radiusZ": 12.0, "height": 6.8 },
+    { "x": 45.0, "z": 24.0, "radiusX": 15.0, "radiusZ": 11.0, "height": 6.4 }
+  ],
+  "resourceZones": [
+    { "x": -18.0, "z": 46.0, "supplyAmount": 8000 },
+    { "x": 22.0, "z": -46.0, "supplyAmount": 8000 },
+    { "x": 0.0, "z": 0.0, "supplyAmount": 12000 }
+  ],
+  "playerSpawn": {
+    "x": -34.0,
+    "z": 34.0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AL-FIRQAH AL-MUJAWWALAH",
+  "description": "الفرقة المجوقلة - Native Android 3D Real-Time Strategy Game built with Kotlin and LibGDX 3D",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

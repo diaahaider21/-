@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original Airborne / Tactical Wing Emblem -->
+    <path
+        android:fillColor="#D4A64A"
+        android:pathData="M54,24 L61,44 L84,44 L65,56 L72,77 L54,64 L36,77 L43,56 L24,44 L47,44 Z" />
+    <path
+        android:fillColor="#F0E3C0"
+        android:pathData="M54,32 L58,45 L71,45 L60,52 L64,65 L54,57 L44,65 L48,52 L37,45 L50,45 Z" />
+    <path
+        android:fillColor="#8C6D2E"
+        android:pathData="M18,62 L38,58 L35,66 L22,68 Z" />
+    <path
+        android:fillColor="#8C6D2E"
+        android:pathData="M90,62 L70,58 L73,66 L86,68 Z" />
+</vector>

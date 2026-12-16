@@ -1,0 +1,44 @@
+{
+  "id": "airbase_plateau",
+  "nameEn": "Airbase Plateau",
+  "nameAr": "هضبة القاعدة الجوية",
+  "biome": "DESERT",
+  "width": 140.0,
+  "depth": 140.0,
+  "gridResolution": 70,
+  "basePlateau": { "centerX": -40.0, "centerZ": 34.0, "radius": 24.0, "elevation": 0.5 },
+  "enemyOutpostPlateau": { "centerX": 40.0, "centerZ": -34.0, "radius": 22.0, "elevation": 0.5 },
+  "roads": [
+    {
+      "name": "Runway Spine",
+      "points": [
+        { "x": -24.0, "z": 0.0 },
+        { "x": 0.0, "z": 0.0 },
+        { "x": 24.0, "z": 0.0 }
+      ],
+      "width": 10.0
+    },
+    {
+      "name": "Base Connector",
+      "points": [
+        { "x": -40.0, "z": 34.0 },
+        { "x": -18.0, "z": 6.0 },
+        { "x": 18.0, "z": -6.0 },
+        { "x": 40.0, "z": -34.0 }
+      ],
+      "width": 6.0
+    }
+  ],
+  "ridges": [
+    { "x": 0.0, "z": 32.0, "radiusX": 14.0, "radiusZ": 8.0, "height": 5.8 },
+    { "x": 0.0, "z": -32.0, "radiusX": 14.0, "radiusZ": 8.0, "height": 5.8 },
+    { "x": -48.0, "z": -28.0, "radiusX": 12.0, "radiusZ": 12.0, "height": 6.2 },
+    { "x": 48.0, "z": 28.0, "radiusX": 12.0, "radiusZ": 12.0, "height": 6.2 }
+  ],
+  "resourceZones": [
+    { "x": -18.0, "z": 48.0, "supplyAmount": 9000 },
+    { "x": 18.0, "z": -48.0, "supplyAmount": 9000 },
+    { "x": 0.0, "z": 0.0, "supplyAmount": 12500 }
+  ],
+  "playerSpawn": { "x": -40.0, "z": 34.0 }
+}

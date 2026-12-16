@@ -1,0 +1,63 @@
+name: Build Android APK (AL-FIRQAH AL-MUJAWWALAH)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-android-debug:
+    name: Build Debug APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Project Repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Accept Android SDK Licenses & Install API 35
+        run: |
+          yes | sdkmanager --licenses >/dev/null || true
+          yes | sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make gradlew Executable
+        run: chmod +x gradlew
+
+      - name: Run Unit Tests & Build Debug APK
+        id: gradle_build
+        run: |
+          ./gradlew testDebugUnitTest --stacktrace
+          ./gradlew assembleDebug --stacktrace
+          ls -lh app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload Debug APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AL-FIRQAH-AL-MUJAWWALAH-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+
+      - name: Publish Build Status Summary
+        if: always()
+        run: |
+          echo "### AL-FIRQAH AL-MUJAWWALAH — Android Build Status" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f "app/build/outputs/apk/debug/app-debug.apk" ]; then
+            SIZE=$(du -h app/build/outputs/apk/debug/app-debug.apk | cut -f1)
+            echo "- **Build Result**: SUCCESS" >> "$GITHUB_STEP_SUMMARY"
+            echo "- **Artifact**: \`app/build/outputs/apk/debug/app-debug.apk\` ($SIZE)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- **Build Result**: FAILED (see Gradle logs above for exact compiler or resource error)" >> "$GITHUB_STEP_SUMMARY"
+          fi

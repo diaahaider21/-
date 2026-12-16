@@ -1,0 +1,36 @@
+{
+  "id": "mountain_pass",
+  "nameEn": "Mountain Pass",
+  "nameAr": "الممر الجبلي",
+  "biome": "MOUNTAIN",
+  "width": 140.0,
+  "depth": 140.0,
+  "gridResolution": 70,
+  "basePlateau": { "centerX": -40.0, "centerZ": 38.0, "radius": 22.0, "elevation": 0.5 },
+  "enemyOutpostPlateau": { "centerX": 40.0, "centerZ": -38.0, "radius": 22.0, "elevation": 0.5 },
+  "roads": [
+    {
+      "name": "Canyon Artery",
+      "points": [
+        { "x": -52.0, "z": 50.0 },
+        { "x": -18.0, "z": 18.0 },
+        { "x": 0.0, "z": 0.0 },
+        { "x": 18.0, "z": -18.0 },
+        { "x": 52.0, "z": -50.0 }
+      ],
+      "width": 7.0
+    }
+  ],
+  "ridges": [
+    { "x": -22.0, "z": -12.0, "radiusX": 14.0, "radiusZ": 16.0, "height": 7.2 },
+    { "x": 22.0, "z": 12.0, "radiusX": 14.0, "radiusZ": 16.0, "height": 7.2 },
+    { "x": -48.0, "z": -42.0, "radiusX": 15.0, "radiusZ": 14.0, "height": 7.8 },
+    { "x": 48.0, "z": 42.0, "radiusX": 15.0, "radiusZ": 14.0, "height": 7.8 }
+  ],
+  "resourceZones": [
+    { "x": -20.0, "z": 46.0, "supplyAmount": 8000 },
+    { "x": 20.0, "z": -46.0, "supplyAmount": 8000 },
+    { "x": 0.0, "z": 0.0, "supplyAmount": 14000 }
+  ],
+  "playerSpawn": { "x": -40.0, "z": 38.0 }
+}

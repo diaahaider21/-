@@ -1,0 +1,36 @@
+{
+  "id": "frozen_frontier",
+  "nameEn": "Frozen Frontier",
+  "nameAr": "الحدود المتجمدة",
+  "biome": "ARCTIC",
+  "width": 140.0,
+  "depth": 140.0,
+  "gridResolution": 70,
+  "basePlateau": { "centerX": -38.0, "centerZ": 38.0, "radius": 23.0, "elevation": 0.55 },
+  "enemyOutpostPlateau": { "centerX": 38.0, "centerZ": -38.0, "radius": 21.0, "elevation": 0.55 },
+  "roads": [
+    {
+      "name": "Glacier Convoy Route",
+      "points": [
+        { "x": -52.0, "z": 48.0 },
+        { "x": -16.0, "z": 22.0 },
+        { "x": 0.0, "z": 0.0 },
+        { "x": 16.0, "z": -22.0 },
+        { "x": 52.0, "z": -48.0 }
+      ],
+      "width": 6.8
+    }
+  ],
+  "ridges": [
+    { "x": -20.0, "z": -8.0, "radiusX": 13.0, "radiusZ": 10.0, "height": 6.4 },
+    { "x": 20.0, "z": 8.0, "radiusX": 13.0, "radiusZ": 10.0, "height": 6.4 },
+    { "x": -46.0, "z": -38.0, "radiusX": 14.0, "radiusZ": 14.0, "height": 7.0 },
+    { "x": 46.0, "z": 38.0, "radiusX": 14.0, "radiusZ": 14.0, "height": 7.0 }
+  ],
+  "resourceZones": [
+    { "x": -18.0, "z": 48.0, "supplyAmount": 9000 },
+    { "x": 18.0, "z": -48.0, "supplyAmount": 9000 },
+    { "x": 0.0, "z": 0.0, "supplyAmount": 13000 }
+  ],
+  "playerSpawn": { "x": -38.0, "z": 38.0 }
+}
